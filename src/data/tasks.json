@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "Learn JavaScript",
+    "description": "Study basics like variables, functions, arrays",
+    "status": "completed",
+    "priority": "high",
+    "dueDate": "2026-04-15",
+    "assignedTo": "Saiful",
+    "tags": ["programming", "javascript", "learning"],
+    "createdAt": "2026-04-10T09:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Build Portfolio Website",
+    "description": "Create personal portfolio using React",
+    "status": "in-progress",
+    "priority": "medium",
+    "dueDate": "2026-04-25",
+    "assignedTo": "Rahim",
+    "tags": ["react", "frontend", "project"],
+    "createdAt": "2026-04-12T14:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Practice English",
+    "description": "Daily speaking practice for 30 minutes",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2026-04-30",
+    "assignedTo": "Karim",
+    "tags": ["english", "practice", "daily"],
+    "createdAt": "2026-04-13T08:15:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Learn Next.js",
+    "description": "Understand SSR, routing, and API routes",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-05-05",
+    "assignedTo": "Amina",
+    "tags": ["nextjs", "framework", "web"],
+    "createdAt": "2026-04-14T11:45:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Workout",
+    "description": "30 minutes exercise daily",
+    "status": "in-progress",
+    "priority": "low",
+    "dueDate": "2026-04-21",
+    "assignedTo": "Hasan",
+    "tags": ["health", "fitness", "daily"],
+    "createdAt": "2026-04-15T07:00:00Z"
+  }
+]
